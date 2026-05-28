@@ -30,7 +30,7 @@ const Index = () => {
         <TrustSection />
         <CurriculumSection />
         <FeaturesSection />
-                <PlacementScroll />
+                {/* <PlacementScroll /> */}
 
         <CourseDetailsSection />
         <CourseCurriculum />
