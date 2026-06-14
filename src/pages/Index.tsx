@@ -2,7 +2,7 @@ import { useRef } from "react";
 import Navbar from "@/components/landing/Navbar";
 import HeroSection from "@/components/landing/HeroSection";
 import TrustSection from "@/components/landing/TrustSection";
-// import PlacementScroll from "@/components/landing/PlacementScroll";
+import PlacementScroll from "@/components/landing/PlacementScroll";
 import CurriculumSection from "@/components/landing/CurriculumSection";
 import FeaturesSection from "@/components/landing/FeaturesSection";
 import CourseDetailsSection from "@/components/landing/CourseDetailsSection";
@@ -30,7 +30,7 @@ const Index = () => {
         <TrustSection />
         <CurriculumSection />
         <FeaturesSection />
-                {/* <PlacementScroll /> */}
+                <PlacementScroll />
 
         <CourseDetailsSection />
         <CourseCurriculum />
