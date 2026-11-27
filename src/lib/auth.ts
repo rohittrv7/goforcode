@@ -4,10 +4,10 @@ import { cookies } from "next/headers";
 
 export const AUTH_COOKIE_NAME = "goforcode_token";
 
+const HARDCODED_JWT_SECRET = "8fK3mP9xQ2vL7nR4wZ6bT1yC5hJ0dS8a";
+
 function getSecretKey(): Uint8Array {
-  const secret =
-    process.env.JWT_SECRET || "goforcode-super-secret-key-rohittrv7-2026";
-  return new TextEncoder().encode(secret);
+  return new TextEncoder().encode(HARDCODED_JWT_SECRET);
 }
 
 export interface SessionPayload {
