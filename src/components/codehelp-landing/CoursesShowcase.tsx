@@ -113,6 +113,10 @@ export function CoursesShowcase() {
                   </span>
                   <span className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400" />
+                    4 Days/Week (3 Days Coding + 1 Day Communication)
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-sky-400" />
                     {totalLessons} Lessons &amp; Progress Sheet
                   </span>
                 </div>

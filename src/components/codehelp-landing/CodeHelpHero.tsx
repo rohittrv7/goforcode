@@ -82,7 +82,7 @@ export function CodeHelpHero() {
           <div className="lg:col-span-7 space-y-6">
             <div className="hero-stagger inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1.5 text-xs font-medium text-primary">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>GoForCode • Developed by Rohit (rohittrv7)</span>
+              <span>GoForCode</span>
             </div>
 
             <h1 className="hero-stagger text-3xl font-extrabold tracking-tight font-heading sm:text-5xl lg:text-6xl leading-[1.12]">
@@ -141,16 +141,6 @@ export function CodeHelpHero() {
                 <Play className="h-4 w-4 text-primary" />
                 View Curriculum
               </Link>
-
-              <a
-                href="https://github.com/rohittrv7"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-border/70 bg-secondary/50 px-4 py-3.5 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-              >
-                <Github className="h-4 w-4" />
-                rohittrv7
-              </a>
             </div>
 
             <div className="hero-stagger flex flex-wrap items-center gap-5 pt-2 text-xs sm:text-sm text-muted-foreground">

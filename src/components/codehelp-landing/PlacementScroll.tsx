@@ -60,6 +60,22 @@ const STUDENTS = [
     position: "React Developer",
     CTC: "3 LPA",
   },
+  {
+    id: 8,
+    img: "/image/akash.jpeg",
+    name: "Akash Kumar",
+    company: "Talentrise Technokrate",
+    position: "React Developer",
+    CTC: "3 LPA",
+  },
+  {
+    id: 9,
+    img: "/image/navin.jpeg",
+    name: "Navin Kumar",
+    company: "Satya Sattelite",
+    position: "React Developer",
+    CTC: "3 LPA",
+  },
 ];
 
 export function PlacementScroll() {
