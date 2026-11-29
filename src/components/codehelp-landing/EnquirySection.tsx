@@ -66,7 +66,7 @@ export function EnquirySection() {
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="h-4 w-4 text-primary" />
-                <span>Patna HQ | Noida Expansion, India</span>
+                <span>KB-35, 3rd Floor, JTM Mall, Jagatpura, Jaipur</span>
               </div>
             </div>
           </div>
